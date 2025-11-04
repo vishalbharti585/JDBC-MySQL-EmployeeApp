@@ -1,35 +1,33 @@
-# 🧩 Java JDBC MySQL Employee Management System
+# 🧩 Connecting to MySQL and Fetching Data from a Table (Java JDBC)
 
-This project demonstrates how to connect **Java** with **MySQL** using **JDBC (Java Database Connectivity)** to perform basic **CRUD operations** such as inserting and viewing employee records.  
-It’s a beginner-friendly project showing how real-world applications interact with relational databases.
-
----
-
-## 🚀 Features
-
-✅ Connects Java with MySQL using JDBC  
-✅ Insert new employee records securely using `PreparedStatement`  
-✅ Fetch and display all employees from the database  
-✅ Simple **menu-driven console UI** for user interaction  
-✅ Proper **exception handling** for duplicate entries and connection issues  
+This project demonstrates how to connect **Java** with **MySQL** using **JDBC (Java Database Connectivity)** and fetch data from a table named `Employee`.  
+It helps beginners understand how to establish a connection between Java and a MySQL database, execute SQL queries, and display results using JDBC classes.
 
 ---
 
-## 🧠 Concepts Used
+## 🚀 Objective
 
-- JDBC Driver (`com.mysql.cj.jdbc.Driver`)
-- `Connection`, `Statement`, and `PreparedStatement`
-- SQL Commands: `INSERT`, `SELECT`, `CREATE`, `DROP`
-- Exception handling (`SQLException`, `ClassNotFoundException`)
-- Console input with `Scanner`
+To develop a Java program that connects to a MySQL database and retrieves data from a single table named **Employee** using JDBC.
+
+---
+
+## 🧠 Concepts Covered
+
+- Loading the **MySQL JDBC Driver**
+- Establishing database connection using `DriverManager`
+- Using **Connection**, **Statement**, and **ResultSet** classes
+- Executing SQL commands (`SELECT`)
+- Iterating through result sets to display data
+- Handling exceptions and closing connections properly
 
 ---
 
 ## ⚙️ Setup Instructions
 
 ### 1️⃣ Install and Configure MySQL
-1. Make sure MySQL is installed and running.
-2. Open **MySQL Command Line** or **Workbench**, and run:
+
+Make sure MySQL is installed and running.  
+Open **MySQL Command Line** or **MySQL Workbench**, then run the following:
 
 ```sql
 CREATE DATABASE companydb;
