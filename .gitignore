@@ -1,0 +1,22 @@
+# Ignore compiled class files
+*.class
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore IDE-specific folders
+/.idea/
+/.vscode/
+/target/
+/bin/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore JAR or build output (optional)
+*.jar
+
+# Ignore MySQL connection configs if any
+*.properties
